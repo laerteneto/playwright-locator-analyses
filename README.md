@@ -245,3 +245,12 @@ pnpm run docs:images # regenerate the README screenshots in docs/images/
 ```
 
 CI (`.github/workflows/ci.yml`) runs all of the above on Node 22 and 24 for every push to `main` and every pull request, and uploads the generated reports as artifacts. Dependabot (`.github/dependabot.yml`) checks npm packages and GitHub Actions weekly, with at most 5 open pull requests.
+
+## More tools by the same author
+
+- [cypress-locator-analyses](https://github.com/laerteneto/cypress-locator-analyses): grades Cypress selector fragility (A–F) and ranks the tests most likely to break
+- [create-cypress-skeleton](https://github.com/laerteneto/cypress-skeleton-project): start a production-ready Cypress suite with `npm create cypress-skeleton`
+- [create-playwright-skeleton](https://github.com/laerteneto/playwright-skeleton-project): start a production-ready Playwright suite with `npm create playwright-skeleton`
+- [cypress-retry-after-run](https://github.com/laerteneto/cypress-retry-after-run): re-run only the failed specs after the full run
+
+See everything at [github.com/laerteneto](https://github.com/laerteneto) and [npmjs.com/~laerteneto](https://www.npmjs.com/~laerteneto).
